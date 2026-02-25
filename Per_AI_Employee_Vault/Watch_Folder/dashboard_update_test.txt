@@ -1,0 +1,10 @@
+TEST FOR DASHBOARD UPDATE
+
+This file is created to test the complete workflow:
+1. File System Watcher should detect this file
+2. Create an action item in Needs_Action
+3. Orchestrator should process the action item
+4. Dashboard.md should be updated with the activity
+5. File should be moved to Done folder
+
+Testing real-time dashboard update functionality.

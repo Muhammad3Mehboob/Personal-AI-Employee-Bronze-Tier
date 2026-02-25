@@ -1,0 +1,217 @@
+{
+  "main": {
+    "id": "080c1280be9f2c81",
+    "type": "split",
+    "children": [
+      {
+        "id": "e7b60805a4c80e6b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0905b4a638857f66",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "53cb2912a5ce4ad6",
+    "type": "split",
+    "children": [
+      {
+        "id": "9a221a619ca2f95e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d79e43bd2245feb2",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "0a2d2269ff013c12",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "17c6d61833d99536",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "a4da08b823b9eaaa",
+    "type": "split",
+    "children": [
+      {
+        "id": "8174abd63555ee0f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9a955b32b434a186",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "90726e3ae26f6b70",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "4eb2aaa56c16d566",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "3968902142207e1e",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "202ece715faa5ca1",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "0905b4a638857f66",
+  "lastOpenFiles": [
+    "Business_Goals.md",
+    "AI_Employee_Vault/Dashboard.md",
+    "README.md",
+    "AI_Employee_Vault/Needs_Action/test.md.md",
+    "Company_Handbook.md",
+    "AI_Employee_Vault/Done/test.md.md",
+    "AI_Employee_Vault/Needs_Action/test_file.md  This is a test file for AI Employee Please process invoice immediately Toggle file explorer.md",
+    "AI_Employee_Vault/Done/test_file.md  This is a test file for AI Employee Please process invoice immediately Toggle file explorer.md",
+    "AI_Employee_Vault/Needs_Action/This is a test file for AI Employee Please process invoice immediately Toggle file explorer..md",
+    "AI_Employee_Vault/Needs_Action/This is a test file for AI Employee Please process invoice immediately Toggle file explorer..md",
+    "AI_Employee_Vault/Done/This is a test file for AI Employee Please process invoice immediately Toggle file explorer..md",
+    "AI_Employee_Vault/Done/Untitled.md",
+    "AI_Employee_Vault/Needs_Action/test_task.md.md",
+    "AI_Employee_Vault/Done/test_task.md.md",
+    "update_dashboard_dynamic.py",
+    "test_stats.py",
+    "AI_Employee_Vault/Done/ACTION_FILE_MOD_test_file_detection_1771929955.md",
+    "AI_Employee_Vault/Done/ACTION_FILE_MOD_test_document_1771929955.md",
+    "AI_Employee_Vault/Done/ACTION_FILE_MOD_test_1771929955.md",
+    "AI_Employee_Vault/Done/ACTION_FILE_MOD_final_test_invoice_urgent.pdf_1771929955.md",
+    "AI_Employee_Vault/Done/ACTION_FILE_MOD_end_to_end_test_1771929955.md",
+    "orchestrator_enhanced.py",
+    "AI_Employee_Vault/Needs_Action/ACTION_FILE_MOD_final_test_invoice_urgent.pdf_1771929955.md",
+    "AI_Employee_Vault/Needs_Action/ACTION_FILE_MOD_test_1771929955.md",
+    "AI_Employee_Vault/Needs_Action/ACTION_FILE_MOD_end_to_end_test_1771929955.md",
+    "AI_Employee_Vault/Needs_Action/ACTION_FILE_MOD_test_document_1771929955.md",
+    "AI_Employee_Vault/Needs_Action/ACTION_FILE_MOD_test_file_detection_1771929955.md",
+    "Dashboard.md",
+    "Watch_Folder/dashboard_update_test.txt",
+    "nul",
+    "AI_Employee_Vault/Logs/orchestrator_20260224.log",
+    "AI_Employee_Vault/Logs/filesystem_watcher_20260224.log",
+    "Watch_Folder/final_verification_test.txt",
+    "AI_Employee_Vault/Logs/orchestrator_20260221.log",
+    "AI_Employee_Vault/Logs/filesystem_watcher_20260221.log"
+  ]
+}

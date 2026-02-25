@@ -1,0 +1,181 @@
+{
+  "main": {
+    "id": "89f189d2710e7e73",
+    "type": "split",
+    "children": [
+      {
+        "id": "87baeb85381d6776",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1449947eaae9f2e6",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "70024b844a66da79",
+    "type": "split",
+    "children": [
+      {
+        "id": "8f1cdf56c99d640d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "30f1da2e653d7a2b",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "ec8f4c3a5993bd42",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "f4f8e96066a21423",
+    "type": "split",
+    "children": [
+      {
+        "id": "9d0b836ec3164a4a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "905f6bb22ec2f68d",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "f938727843920e40",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "a357ccb858cce0d9",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "b0aa2fd5faa0c2d5",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "de8e1746786a445d",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "1449947eaae9f2e6",
+  "lastOpenFiles": [
+    "Untitled.md",
+    "Personal AI Employee Hackathon 0_ Building Autonomous FTEs in 2026.md",
+    "AI_Employee_Vault/README.md",
+    "AI_Employee_Vault/Test_Claude_Access.md",
+    "AI_Employee_Vault/BRONZE_TIER_COMPLETION.md",
+    "AI_Employee_Vault/Business_Goals.md",
+    "AI_Employee_Vault/Claude_Code_Integration_Test.md",
+    "AI_Employee_Vault/Company_Handbook.md",
+    "AI_Employee_Vault/Dashboard.md",
+    "AI_Employee_Vault/Watch_Folder/test_document.txt",
+    "AI_Employee_Vault/Watch_Folder",
+    "AI_Employee_Vault/orchestrator.py"
+  ]
+}

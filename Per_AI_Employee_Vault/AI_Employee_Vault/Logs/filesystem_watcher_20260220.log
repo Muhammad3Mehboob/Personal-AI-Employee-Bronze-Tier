@@ -1,0 +1,12 @@
+2026-02-20 16:20:21,174 - DropFolderHandler - INFO - Copied test.txt to Inbox
+2026-02-20 16:20:21,175 - DropFolderHandler - INFO - Created action item ACTION_FILE_DROP_FILE_test_1771586421.md
+2026-02-20 16:40:29,251 - DropFolderHandler - INFO - Created modification record ACTION_FILE_MOD_test_1771587629.md
+2026-02-20 16:40:29,253 - DropFolderHandler - INFO - Created modification record ACTION_FILE_MOD_test_1771587629.md
+2026-02-20 16:40:29,254 - DropFolderHandler - INFO - Created modification record ACTION_FILE_MOD_test_1771587629.md
+2026-02-20 16:40:36,294 - DropFolderHandler - INFO - Created modification record ACTION_FILE_MOD_test_1771587636.md
+2026-02-20 16:40:36,305 - DropFolderHandler - INFO - Created modification record ACTION_FILE_MOD_test_1771587636.md
+2026-02-20 16:40:36,310 - DropFolderHandler - INFO - Created modification record ACTION_FILE_MOD_test_1771587636.md
+2026-02-20 16:40:38,329 - DropFolderHandler - INFO - Created modification record ACTION_FILE_MOD_test_1771587638.md
+2026-02-20 16:40:38,332 - DropFolderHandler - INFO - Created modification record ACTION_FILE_MOD_test_1771587638.md
+2026-02-20 16:40:38,334 - DropFolderHandler - INFO - Created modification record ACTION_FILE_MOD_test_1771587638.md
+2026-02-20 17:53:30,345 - DropFolderHandler - INFO - Ignoring file end_to_end_test.txt.tmp.12952.1771592010343, extension not allowed

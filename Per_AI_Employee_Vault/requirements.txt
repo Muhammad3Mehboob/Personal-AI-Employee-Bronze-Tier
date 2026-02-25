@@ -1,0 +1,4 @@
+# Required packages for AI Employee File System Watcher
+watchdog>=3.0.0
+pathlib
+logging
