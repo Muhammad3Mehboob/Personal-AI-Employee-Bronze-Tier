@@ -1,3 +1,0 @@
-URGENT INVOICE REQUEST
-
-This is an urgent invoice request that should trigger high priority processing according to the Company Handbook rules. The filename contains "invoice" and "urgent" which should trigger high priority classification.

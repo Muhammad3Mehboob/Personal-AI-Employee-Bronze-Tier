@@ -1,0 +1,222 @@
+# ============================================================================
+# Personal AI Employee - .gitignore
+# Prevents accidental commit of credentials, sessions, and sensitive data
+# ============================================================================
+
+# ----------------------------------------------------------------------------
+# CREDENTIALS & SECRETS (CRITICAL - NEVER COMMIT)
+# ----------------------------------------------------------------------------
+
+# Environment files (all variants)
+.env
+.env.example
+.env.local
+.env.production
+.env.development
+.env.backup
+.env.*
+
+# Credential files (all patterns)
+gmail_credentials.json
+linkedin_credentials.json
+credentials.json
+credentials_*.json
+*_credentials.json
+credentials/
+
+# OAuth tokens and session files
+*.pickle
+*_token.pickle
+*_token.json
+*_secret.json
+*.pem
+*.key
+*.secret
+*.p12
+*.pfx
+
+# WhatsApp session data
+whatsapp_session/
+whatsapp_session_*/
+session_data/
+
+# Google OAuth files
+client_secret_*.json
+service_account*.json
+
+# ----------------------------------------------------------------------------
+# PYTHON ARTIFACTS
+# ----------------------------------------------------------------------------
+
+# Byte-compiled / optimized
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Distribution / packaging
+*.egg-info/
+*.egg
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# mypy
+.mypy_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IPython
+profile_default/
+ipython_config.py
+
+# ----------------------------------------------------------------------------
+# OBSIDIAN VAULT - SENSITIVE FILES
+# ----------------------------------------------------------------------------
+
+# Vault internal data
+.vault
+.workspace
+
+# Generated briefings (contain business data)
+AI_Employee_Vault/Briefings/
+
+# Logs (may contain sensitive data)
+Logs/
+*.log
+
+# WhatsApp session (inside vault)
+AI_Employee_Vault/whatsapp_session/
+
+# Ralph Wiggum state files (may contain task data)
+AI_Employee_Vault/ralph_*.json
+AI_Employee_Vault/ralph_state_*.json
+
+# ----------------------------------------------------------------------------
+# NODE.JS / MCP SERVERS
+# ----------------------------------------------------------------------------
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# ----------------------------------------------------------------------------
+# IDE & EDITOR FILES
+# ----------------------------------------------------------------------------
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+nul
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# ----------------------------------------------------------------------------
+# ONE DRIVE & CLOUD SYNC
+# ----------------------------------------------------------------------------
+
+# OneDrive sync files
+*.sync-conflict-*
+*~$*
+
+# Cloud storage markers
+.dropbox
+.dropbox.attr
+.dropbox.cache/
+
+# ----------------------------------------------------------------------------
+# DOCKER
+# ----------------------------------------------------------------------------
+
+# Docker compose override (may contain local secrets)
+docker-compose.override.yml
+
+# Docker volumes
+.volumes/
+postgres_data/
+odoo_data/
+
+# ----------------------------------------------------------------------------
+# TEMPORARY & BACKUP FILES
+# ----------------------------------------------------------------------------
+
+*.tmp
+*.temp
+*.bak
+*.backup
+*.swp
+*.swo
+*~
+
+# Test files that may contain credentials
+test_credentials.*
+test_env.*
+
+# ----------------------------------------------------------------------------
+# SECURITY & AUDIT
+# ----------------------------------------------------------------------------
+
+# Security scan results
+security_audit_*.json
+credential_rotation_*.json
+
+# Pre-commit hook logs
+.pre-commit-hooks.log
+
+# ----------------------------------------------------------------------------
+# DOCUMENTATION - AUTO-GENERATED
+# ----------------------------------------------------------------------------
+
+# Auto-generated API docs
+docs/api/
+apidoc/
+
+# ----------------------------------------------------------------------------
+# OS-SPECIFIC
+# ----------------------------------------------------------------------------
+
+# Windows
+$RECYCLE.BIN/
+System Volume Information/
+
+# Linux
+.fuse_hidden*
+.directory
+
+# ----------------------------------------------------------------------------
+# END OF GITIGNORE
+# ----------------------------------------------------------------------------
+# IMPORTANT: If you need to commit a credential file for any reason:
+# 1. Use git-crypt or git-secret for encryption
+# 2. Never commit plaintext secrets
+# 3. Use placeholder values in example files (.env.example)
+# ----------------------------------------------------------------------------

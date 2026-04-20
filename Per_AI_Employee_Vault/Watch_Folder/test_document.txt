@@ -1,5 +1,0 @@
-This is a test document to demonstrate the file system watcher functionality.
-
-The AI Employee should detect this file, create an action item in the Needs_Action folder, and process it according to the Company Handbook rules.
-
-This demonstrates the Bronze Tier requirement of having a working Watcher script that monitors file system changes.

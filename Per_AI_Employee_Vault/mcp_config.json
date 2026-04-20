@@ -1,0 +1,58 @@
+{
+  "servers": [
+    {
+      "name": "email",
+      "command": "python",
+      "args": ["./email_mcp_server.py"],
+      "env": {
+        "SMTP_SERVER": "${env.SMTP_SERVER}",
+        "SMTP_PORT": "${env.SMTP_PORT}",
+        "EMAIL_ADDRESS": "${env.EMAIL_ADDRESS}",
+        "EMAIL_PASSWORD": "${env.EMAIL_PASSWORD}"
+      }
+    },
+    {
+      "name": "facebook",
+      "command": "python",
+      "args": ["./Facebook_Integration/facebook_mcp_server.py"],
+      "env": {
+        "FACEBOOK_ACCESS_TOKEN": "${env.FACEBOOK_ACCESS_TOKEN}",
+        "FACEBOOK_APP_ID": "${env.FACEBOOK_APP_ID}",
+        "FACEBOOK_APP_SECRET": "${env.FACEBOOK_APP_SECRET}"
+      }
+    },
+    {
+      "name": "instagram",
+      "command": "python",
+      "args": ["./Facebook_Integration/instagram_mcp_server.py"],
+      "env": {
+        "FACEBOOK_ACCESS_TOKEN": "${env.FACEBOOK_ACCESS_TOKEN}",
+        "FACEBOOK_APP_ID": "${env.FACEBOOK_APP_ID}",
+        "FACEBOOK_APP_SECRET": "${env.FACEBOOK_APP_SECRET}"
+      }
+    },
+    {
+      "name": "twitter",
+      "command": "python",
+      "args": ["./Facebook_Integration/twitter_mcp_server.py"],
+      "env": {
+        "TWITTER_BEARER_TOKEN": "${env.TWITTER_BEARER_TOKEN}",
+        "TWITTER_API_KEY": "${env.TWITTER_API_KEY}",
+        "TWITTER_API_SECRET": "${env.TWITTER_API_SECRET}",
+        "TWITTER_ACCESS_TOKEN": "${env.TWITTER_ACCESS_TOKEN}",
+        "TWITTER_ACCESS_TOKEN_SECRET": "${env.TWITTER_ACCESS_TOKEN_SECRET}"
+      }
+    },
+    {
+      "name": "odoo",
+      "command": "python",
+      "args": ["./Odoo_Integration/odoo_mcp_server.py"],
+      "env": {
+        "ODOO_URL": "${env.ODOO_URL}",
+        "ODOO_DB": "${env.ODOO_DB}",
+        "ODOO_USERNAME": "${env.ODOO_USERNAME}",
+        "ODOO_PASSWORD": "${env.ODOO_PASSWORD}"
+      }
+    }
+  ]
+}

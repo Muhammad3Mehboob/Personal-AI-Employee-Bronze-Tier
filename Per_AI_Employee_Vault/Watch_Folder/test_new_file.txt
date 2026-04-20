@@ -1,5 +1,0 @@
-This is a test file to verify that the orchestrator processes new files correctly.
-
-The AI Employee should detect this file, create an action item in the Needs_Action folder, process it, and move it to the Done folder.
-
-This verifies the complete workflow functionality.

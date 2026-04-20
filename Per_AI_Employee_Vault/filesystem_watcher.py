@@ -26,16 +26,21 @@ class DropFolderHandler(FileSystemEventHandler):
         self.needs_action.mkdir(parents=True, exist_ok=True)
         self.inbox.mkdir(parents=True, exist_ok=True)
 
-        # Set up logging
-        logging.basicConfig(
-            level=logging.INFO,
-            format='%(asctime)s - %(name)s - %(levelname)s - %(message)s',
-            handlers=[
-                logging.FileHandler(self.vault_path / 'Logs' / f'filesystem_watcher_{datetime.now().strftime("%Y%m%d")}.log'),
-                logging.StreamHandler()
-            ]
-        )
+        # Set up logging - use direct logger configuration (works even after basicConfig is called)
+        log_dir = self.vault_path / 'Logs'
+        log_dir.mkdir(parents=True, exist_ok=True)
         self.logger = logging.getLogger(self.__class__.__name__)
+        self.logger.setLevel(logging.INFO)
+        # Clear existing handlers to avoid duplicates
+        self.logger.handlers = []
+        fh = logging.FileHandler(log_dir / f'filesystem_watcher_{datetime.now().strftime("%Y%m%d")}.log')
+        fh.setLevel(logging.INFO)
+        fh.setFormatter(logging.Formatter('%(asctime)s - %(name)s - %(levelname)s - %(message)s'))
+        self.logger.addHandler(fh)
+        sh = logging.StreamHandler()
+        sh.setLevel(logging.INFO)
+        sh.setFormatter(logging.Formatter('%(message)s'))
+        self.logger.addHandler(sh)
 
     def on_created(self, event):
         """Handle file creation events."""
@@ -46,9 +51,89 @@ class DropFolderHandler(FileSystemEventHandler):
 
         # Only process certain file types
         allowed_extensions = ['.txt', '.pdf', '.docx', '.xlsx', '.csv', '.md']
-        if source.suffix.lower() not in allowed_extensions:
-            self.logger.info(f"Ignoring file {source.name}, extension not allowed")
-            return
+
+        # Check if the actual file extension is allowed
+        if source.suffix.lower() in allowed_extensions:
+            # This is a valid file with allowed extension, process it
+            self.process_valid_file(source)
+        else:
+            # This might be a temporary file with a complex pattern like:
+            # "file.txt.tmp.12345.67890" or "file.txt~" or "file.txt.swp"
+
+            source_name = source.name
+
+            # Remove common temporary suffix patterns like ".tmp.12345.67890"
+            import re
+            # Pattern matches: .tmp.NUMBERS or .tmp.NUMBERS.NUMBERS or similar temp patterns
+            temp_pattern = r'\.[^.]*\.\d+(?:\.\d+)*$'
+
+            # First, try removing complex temporary suffixes
+            cleaned_name = re.sub(temp_pattern, '', source_name)
+
+            # Check if the cleaned name has an allowed extension
+            has_allowed_ext = False
+            for ext in allowed_extensions:
+                if cleaned_name.lower().endswith(ext):
+                    has_allowed_ext = True
+                    break
+
+            if not has_allowed_ext:
+                # Try another approach: check if any allowed extension appears anywhere in the name
+                # before any temporary suffix
+                temp_indicators = ['~', '.tmp', '.swp', '.bak', '.part', '.crdownload']
+
+                # Look for allowed extensions in the original name
+                for ext in allowed_extensions:
+                    if ext in source_name.lower():
+                        # Found an allowed extension somewhere in the name
+                        # Check if it's followed by a temp indicator
+                        pos = source_name.lower().rfind(ext)
+                        if pos != -1:
+                            # Check what comes after this extension
+                            after_pos = pos + len(ext)
+                            if after_pos < len(source_name):
+                                remainder = source_name[after_pos:]
+                                # If remainder contains only temp indicators, it's likely a temp file
+                                is_temp = any(temp_indicator in remainder for temp_indicator in temp_indicators)
+                                if is_temp:
+                                    has_allowed_ext = True
+                                    break
+                            else:
+                                # Extension is at the very end, but actual suffix is different
+                                # This could be a complex temp file
+                                has_allowed_ext = True
+                                break
+
+            if not has_allowed_ext:
+                self.logger.info(f"Ignoring file {source.name}, extension not allowed")
+                return
+
+            # If it's likely a temp file for an allowed extension, wait briefly for it to be finalized
+            time.sleep(0.5)
+
+            # After waiting, check if the file still exists
+            if not source.exists():
+                return
+
+            # Recheck the extension after the delay
+            if source.suffix.lower() in allowed_extensions:
+                # The file has the right extension now, process it
+                self.process_valid_file(source)
+
+    def process_valid_file(self, source: Path):
+        """Process a file that has been validated as having an allowed extension."""
+        # Create a copy in Inbox first
+        inbox_dest = self.inbox / f'FILE_{source.name}'
+        try:
+            import shutil
+            shutil.copy2(source, inbox_dest)
+            self.logger.info(f"Copied {source.name} to Inbox")
+
+            # Create metadata file with action item
+            self.create_metadata(inbox_dest, source)
+
+        except Exception as e:
+            self.logger.error(f"Error processing file {source}: {str(e)}")
 
         # Create a copy in Inbox first
         inbox_dest = self.inbox / f'FILE_{source.name}'
@@ -61,6 +146,21 @@ class DropFolderHandler(FileSystemEventHandler):
 
         except Exception as e:
             self.logger.error(f"Error processing file {source}: {str(e)}")
+
+    def on_moved(self, event):
+        """Handle file move/rename events (often occurs when temp files are finalized)."""
+        if event.is_directory:
+            return
+
+        dest = Path(event.dest_path)
+
+        # Only process certain file types
+        allowed_extensions = ['.txt', '.pdf', '.docx', '.xlsx', '.csv', '.md']
+        if dest.suffix.lower() in allowed_extensions:
+            # This is a valid file with allowed extension, process it
+            self.process_valid_file(dest)
+        else:
+            self.logger.info(f"Ignoring moved file {dest.name}, extension not allowed")
 
     def on_modified(self, event):
         """Handle file modification events."""

@@ -1,4 +1,37 @@
-# Required packages for AI Employee File System Watcher
+# Required packages for AI Employee Gold Tier Implementation
+
+# Core file system monitoring (existing from Bronze tier)
 watchdog>=3.0.0
-pathlib
-logging
+
+# Scheduling functionality
+schedule>=1.2.0
+
+# Google API for Gmail (Silver tier requirement)
+google-auth>=2.23.0
+google-auth-oauthlib>=1.1.0
+google-auth-httplib2>=0.1.0
+google-api-python-client>=2.99.0
+
+# Playwright for WhatsApp Web automation (Silver tier requirement)
+playwright>=1.38.0
+
+# For email functionality (Silver tier requirement)
+# Note: smtplib and email modules are built into Python, so no additional packages needed
+
+# For LinkedIn API (Silver tier requirement)
+# For production: linkedin-api-client or similar package would be needed
+requests>=2.31.0
+
+# For Facebook/Instagram API (Gold tier requirement)
+requests>=2.31.0
+
+# For Odoo integration (Gold tier requirement)
+xmlrpc
+
+# For MCP Server functionality
+# For production: @anthropic/mcp or similar would be needed
+
+# General utilities
+pathlib ; python_version < "3.4"
+datetime ; python_version < "3.2"
+typing-extensions>=4.7.0

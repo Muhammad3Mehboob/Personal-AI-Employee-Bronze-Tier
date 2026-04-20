@@ -1,0 +1,27 @@
+{
+  "name": "ralph-wiggum",
+  "version": "1.0.0",
+  "description": "Autonomous task completion loop - keeps Claude Code working until tasks are genuinely complete",
+  "author": "Personal AI Employee Project",
+  "hooks": {
+    "stop": {
+      "enabled": true,
+      "script": "ralph_wiggum_stop_hook.py",
+      "interpreter": "python",
+      "description": "Intercepts Claude's exit attempt and checks if task is truly complete before allowing exit"
+    }
+  },
+  "commands": {
+    "ralph-loop": {
+      "description": "Start a Ralph Wiggum autonomous work loop for multi-step tasks",
+      "usage": "/ralph-loop \"task description\" [--max-iterations N] [--completion-promise TEXT]",
+      "handler": "ralph_wiggum_stop_hook.py"
+    }
+  },
+  "configuration": {
+    "default_max_iterations": 10,
+    "default_completion_promise": "TASK_COMPLETE",
+    "state_file": "ralph_wiggum_state.json",
+    "log_file_pattern": "ralph_wiggum_*.log"
+  }
+}
